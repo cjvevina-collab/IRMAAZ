@@ -1,0 +1,6 @@
+{
+  "name": "IRMAAZ STORE",
+  "description": "Luxury flagship e-commerce storefront and complete store management console for IRMAAZ STORE Lahore — Smart Shopping, Better Living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
